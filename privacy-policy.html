@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidad — DeimosCast</title>
+  <style>
+    :root {
+      --bg: #0b0f14;
+      --surface: #121821;
+      --border: #1e2836;
+      --ink: #eef2f7;
+      --muted: #9aa7b8;
+      --mint: #3ef0b4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px 28px;
+    }
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--mint);
+      margin-bottom: 6px;
+    }
+    h1 {
+      font-size: 28px;
+      margin: 0 0 12px;
+      line-height: 1.25;
+    }
+    .meta {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 28px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      font-size: 18px;
+      margin: 26px 0 10px;
+      color: var(--ink);
+    }
+    p, li {
+      color: #d6deea;
+      font-size: 15px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    a {
+      color: var(--mint);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 600px) {
+      main { padding: 24px 18px; }
+      h1 { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">DeimosCast · by DeimosCode</div>
+    <h1>Política de Privacidad</h1>
+    <div class="meta">
+      <strong>Última actualización:</strong> 28 de diciembre de 2026<br>
+      <strong>Responsable:</strong> DeimosCode<br>
+      <strong>Correo de contacto:</strong> <a href="mailto:abraham.naranjo.per@gmail.com">abraham.naranjo.per@gmail.com</a>
+    </div>
+
+    <p>Esta Política de Privacidad describe cómo <strong>DeimosCast</strong> (aplicación móvil para Android y receptor para Android TV) trata la información cuando utilizas el servicio.</p>
+
+    <h2>1. Información que no recopilamos directamente</h2>
+    <ul>
+      <li>DeimosCast <strong>no requiere crear cuentas</strong> ni iniciar sesión con correo o contraseña propios.</li>
+      <li>DeimosCast <strong>no sube ni almacena</strong> el vídeo de tu pantalla, tu audio ni los archivos multimedia locales en servidores externos de DeimosCode. Toda la duplicación de pantalla y la transmisión de vídeos o imágenes ocurren <strong>exclusivamente dentro de tu red Wi‑Fi local</strong> entre tu móvil y tu Android TV emparejado mediante código QR.</li>
+    </ul>
+
+    <h2>2. Permisos que solicita la aplicación móvil</h2>
+    <ul>
+      <li><strong>Cámara (<code>CAMERA</code>):</strong> únicamente para escanear el código QR mostrado por DeimosCast TV. No se graban ni transmiten imágenes de la cámara.</li>
+      <li><strong>Micrófono / Audio (<code>RECORD_AUDIO</code>):</strong> utilizado únicamente junto con la API <code>AudioPlaybackCapture</code> de Android (Android 10+) para capturar el audio interno de las aplicaciones permitidas y enviarlo a tu Android TV durante la duplicación. No se graba tu voz ni se envía audio a servidores externos.</li>
+      <li><strong>Captura de pantalla (<code>FOREGROUND_SERVICE_MEDIA_PROJECTION</code>):</strong> se solicita cada vez que inicias una sesión de duplicación mediante el cuadro de confirmación oficial de Android. El vídeo se codifica y envía solo al Android TV vinculado en tu red local.</li>
+      <li><strong>Servicios en primer plano y red local:</strong> necesarios para mantener estable la duplicación y el servidor HTTP local cuando compartes un vídeo o imagen desde tu galería.</li>
+    </ul>
+    <p><em>La aplicación receptora <strong>DeimosCast TV</strong> no solicita permisos de cámara ni micrófono y no muestra anuncios.</em></p>
+
+    <h2>3. Servicios de terceros (solo en la app móvil)</h2>
+    <p>En el plan gratuito, la versión móvil utiliza servicios de Google:</p>
+    <ul>
+      <li><strong>Google AdMob (<code>google_mobile_ads</code>):</strong> para mostrar anuncios intersticiales antes de iniciar sesiones gratuitas en 720p. AdMob puede recopilar identificadores de publicidad, dirección IP, datos de diagnóstico y métricas de interacción según la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidad de Google</a>.</li>
+      <li><strong>Google Play Billing (<code>in_app_purchase</code>):</strong> para gestionar compras y suscripciones de <strong>DeimosCast Pro</strong> (1080p sin anuncios). DeimosCode no accede ni almacena los datos de tu tarjeta; la facturación se procesa directamente por Google Play.</li>
+    </ul>
+
+    <h2>4. Conservación y eliminación de datos</h2>
+    <ul>
+      <li>Los archivos temporales generados por la conversión local de vídeos (H.264/AAC) se guardan en la caché privada de la app en tu móvil y se eliminan automáticamente al limpiar la caché o al desinstalar la app.</li>
+      <li>Puedes revocar cualquier permiso desde los Ajustes de Android y gestionar o cancelar tu suscripción desde Google Play Store.</li>
+    </ul>
+
+    <h2>5. Menores de edad</h2>
+    <p>DeimosCast no está dirigida específicamente a menores de 13 años y no recopila de forma intencionada información personal de menores.</p>
+
+    <h2>6. Cambios en esta política</h2>
+    <p>Podemos actualizar esta Política de Privacidad si incorporamos nuevas funciones o requisitos legales. Publicaremos cualquier cambio en esta misma dirección junto con su fecha de actualización.</p>
+
+    <footer>
+      <span>© 2026 DeimosCode · DeimosCast</span>
+      <a href="terms-and-conditions.html">Ver Términos y Condiciones</a>
+    </footer>
+  </main>
+</body>
+</html>
